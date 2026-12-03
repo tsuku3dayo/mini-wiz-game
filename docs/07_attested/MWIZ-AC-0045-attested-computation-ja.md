@@ -2,7 +2,7 @@
 id: MWIZ-AC-0045
 type: Attested Computation
 title: 扉と宝箱・通路の出現表・保存の版 8（仕様書 v1.25）の実施記録
-status: review
+status: stable
 version: 1.0
 updated: 2026-12-03
 sources:
@@ -14,7 +14,7 @@ sources:
   - MWIZ-TC-0024（v1.4）
   - MWIZ-TC-0038（v1.1）
   - MWIZ-TC-0041（v1.0）
-verified: null
+verified: { by: "tsuku3dayo", at: "2026-12-03T11:06:34+09:00" }
 ---
 
 # AC-0045 扉と宝箱・通路の出現表・保存の版 8（仕様書 v1.25）の実施記録

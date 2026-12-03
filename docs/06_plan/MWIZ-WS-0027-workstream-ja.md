@@ -63,8 +63,8 @@ verified: null
 
 ## 完了の条件
 
-- [ ] TASK-0045・TASK-0046 がマージ・公開された
-- [ ] 手動テストの結果を AC-0045・AC-0046 に書き、オーナーに承認された
-- [ ] ふりかえり（`docs/retrospectives/ws-27.md`）を書いた
-- [ ] 依頼の影響の一覧の「結果」がすべて埋まった
-- [ ] 再現開発仕様書（`docs/reproduction-specification.md`）を v1.25 に合わせた
+- [x] TASK-0045・TASK-0046 がマージ・公開された
+- [x] 手動テストの結果を AC-0045・AC-0046 に書き、オーナーに承認された
+- [x] ふりかえり（`docs/retrospectives/ws-27.md`）を書いた
+- [x] 依頼の影響の一覧の「結果」がすべて埋まった
+- [x] 再現開発仕様書（`docs/reproduction-specification.md`）を v1.25 に合わせた

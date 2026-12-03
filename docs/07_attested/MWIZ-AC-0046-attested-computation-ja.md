@@ -2,7 +2,7 @@
 id: MWIZ-AC-0046
 type: Attested Computation
 title: ドロップの効果音 5 つ（案 B）と LG の演出の長さ（仕様書 v1.25）の実施記録
-status: review
+status: stable
 version: 1.0
 updated: 2026-12-03
 sources:
@@ -13,7 +13,7 @@ sources:
   - MWIZ-TC-0032（v1.4）
   - MWIZ-TC-0034（v1.6）
   - MWIZ-TC-0036（v1.3）
-verified: null
+verified: { by: "tsuku3dayo", at: "2026-12-03T11:06:34+09:00" }
 ---
 
 # AC-0046 ドロップの効果音 5 つ（案 B）と LG の演出の長さ（仕様書 v1.25）の実施記録
